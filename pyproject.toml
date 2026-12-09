@@ -1,0 +1,44 @@
+[project]
+name = "logiscale-bigdata"
+version = "0.1.0"
+description = "LogiScale BigData: PySpark Supply Chain Analytics, ML/DL Forecasting & Gemini Control Tower"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "appwrite>=13.0.0",
+    "google-genai>=1.0.0",
+    "lightgbm>=4.5.0",
+    "neuralforecast>=3.0.0",
+    "numpy>=2.0.0",
+    "pandas<3.0.0",
+    "plotly>=5.24.0",
+    "polars>=1.15.0",
+    "psutil>=6.1.0",
+    "pyarrow>=18.0.0",
+    "pydantic>=2.9.0",
+    "pyspark>=3.5.3",
+    "python-dotenv>=1.0.1",
+    "scikit-learn>=1.5.2",
+    "shap>=0.46.0",
+    "streamlit>=1.68.0",
+    "torch>=2.5.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "ruff>=0.8.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "PERF", "RUF"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["."]

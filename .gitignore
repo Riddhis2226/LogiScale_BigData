@@ -1,0 +1,27 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Local big-data & Spark artifacts (stored in Appwrite Cloud)
+data/
+*.parquet
+*.db
+spark-warehouse/
+derby.log
+metastore_db/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
